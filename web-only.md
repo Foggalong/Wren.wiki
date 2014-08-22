@@ -23,6 +23,32 @@ Now it's just a waiting game. GitHub say it should take between 10 and 20 minute
 
 Because you're using the web-only version of Wren all the setting up of your blog will be done through the editing of GitHub files. If you've never used GitHub before this may seem a little daunting but I'll guide you through every step of the way.
 
+### .wren
+
+![](http://i.imgur.com/uKljblF.png)
+
+First off there are a few files you can delete because they are not needed in the web-only version. In your GitHub pages repo go to the .wren folder and delete the following files by clicking on them and then clicking the trashcan in the top right.
+
+* install
+* readme
+* upgrade
+
+Then go to the updater folder and delete every file except the updater.html file. For this one click the little pencil edit button. 
+
+![](http://i.imgur.com/jMrALKI.png)
+
+In the file click in the title box shown above. This is the name of the file, and its location.
+
+
+![](http://i.imgur.com/KumfbP9.png)
+
+Press the backspace key until the word updater has been completely removed. This moves the file within your GitHub repo, specifically moving it to the .wren folder. If something goes wrong just refresh the page and start again.
+
+![](http://i.imgur.com/eWbyq2U.png)
+
+Once that's done scroll to the bottom of the page and click "Commit Changes". Go back to the main repository as we are now done with the .wren folder.
+
+### feeds
 
 ## Upgrading
 
