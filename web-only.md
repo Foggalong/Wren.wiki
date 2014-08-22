@@ -21,4 +21,9 @@ Now it's just a waiting game. GitHub say it should take between 10 and 20 minute
 
 ## Setting Up
 
-Because you're using the web-only version of Wren all the setting up of your blog will be done through the editing of GitHub files. If you've never used GitHub before this may seem a little daunting but we'll guide you through every step of the way.
+Because you're using the web-only version of Wren all the setting up of your blog will be done through the editing of GitHub files. If you've never used GitHub before this may seem a little daunting but I'll guide you through every step of the way.
+
+
+## Upgrading
+
+The only major limitation of the  web-only version of Wren is that it does not currently support upgrading. This means that every time Wren gets a new feature you won't be able to use it unless you start your blog again and manually transfer the files over. I recognise that this is less than ideal so I'll do my best to fix this in later releases. If you know how to you're welcome to manually merge in changes from upstream Wren but this isn't supported.
