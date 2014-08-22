@@ -11,3 +11,9 @@ Go to the [Wren repo](https://github.com/Foggalong/wren) and click the fork butt
 ![](http://i.imgur.com/esotigJ.png)
 
 Wait until the forking screen has finished and you will be automatically redirected to your new repo. From here click on the settings icon in the right hand bar.
+
+![](http://i.imgur.com/nRHKQYL.png)
+
+In the settings menu you need to rename your repository. Change the name from ```wren``` to ```YOUR_GITHUB_NAME_HERE.github.io``` - I've given mine as an example. Then click the rename button.
+
+Now it's just a waiting game. GitHub say it should take between 10 and 20 minutes for your web page to generate. When it has you'll be able to see it by going to http://YOUR_GITHUB_NAME_HERE.github.io
