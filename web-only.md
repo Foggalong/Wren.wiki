@@ -6,4 +6,8 @@ It's possible to use Wren without a server, a domain name, or even a permanent c
 
 ![](http://i.imgur.com/40hikBU.png)
 
-Go to the [Wren repo](https://github.com/Foggalong/wren) and click the fork button in the top right corner. Wait until the forking screen has finished and you will be automatically redirected to your new repo.
+Go to the [Wren repo](https://github.com/Foggalong/wren) and click the fork button in the top right corner. This will create a copy of the Wren repository in your GitHub account.
+
+![](http://i.imgur.com/esotigJ.png)
+
+Wait until the forking screen has finished and you will be automatically redirected to your new repo. From here click on the settings icon in the right hand bar.
