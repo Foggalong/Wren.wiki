@@ -17,3 +17,8 @@ Wait until the forking screen has finished and you will be automatically redirec
 In the settings menu you need to rename your repository. Change the name from ```wren``` to ```YOUR_GITHUB_NAME_HERE.github.io``` - I've given mine as an example. Then click the rename button.
 
 Now it's just a waiting game. GitHub say it should take between 10 and 20 minutes for your web page to generate. When it has you'll be able to see it by going to http://YOUR_GITHUB_NAME_HERE.github.io
+
+
+## Setting Up
+
+Because you're using the web-only version of Wren all the setting up of your blog will be done through the editing of GitHub files. If you've never used GitHub before this may seem a little daunting but we'll guide you through every step of the way.
