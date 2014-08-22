@@ -2,5 +2,10 @@ Welcome to the Wren wiki! This is the go to place for all instructions and help 
 
 * Alongside an existing website
 * As a stand-alone website
-* Using [GitHub pages](https://pages.github.com/) and [git](http://git-scm.com/)
+* Using GitHub pages and git
 * Using GitHub pages (web-only)
+
+More information:
+
+* [GitHub pages](https://pages.github.com/)
+* [git](http://git-scm.com/)
