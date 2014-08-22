@@ -3,3 +3,4 @@ Welcome to the Wren wiki! This is the go to place for all instructions and help 
 * Alongside an existing website
 * As a stand-alone website
 * Using GitHub pages
+* Using GitHub pages (web-only)
