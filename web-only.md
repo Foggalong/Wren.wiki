@@ -3,6 +3,7 @@
 It's possible to use Wren without a server, a domain name, or even a permanent computer. All you need is a GitHub account! It's incredibly easy to set up and is what I recommend to people who want a simple and easy blog which they can update anywhere with an internet connection.
 
 ## Installation
+
 ![](http://i.imgur.com/WUXZlSa.png)
 
 Go to the [Wren repo](https://github.com/Foggalong/wren) and click the fork button in the top right corner. Wait until the forking screen has finished and you will be automatically redirected to your new repo.
