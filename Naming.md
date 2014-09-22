@@ -3,154 +3,145 @@ Wren is named after small bird of the same name. I went for Wren because they ar
 # Names
 
 ## A
-* Alaska
-* Aleutian
+* **Aleutian**
 * Antioquia
 * Apolinar
 
 ## B
-* Banded
-* Band-backed
-* Bar-winged wood
-* Bay
-* Bewick
-* Bicolored
-* Black-bellied
-* Black-throated
-* Brown-throated 
+* **Bewick**
 * Boucard
-* Buff-breasted
-* British Isles
+* Buff (breasted)
 
 ## C
 * Cactus
 * Canebrake
 * Canyon
-* Carolina
-* Caucasian
-* Chestnut-breasted
 * Clarión
-* Cobb
+* **Cobb**
 * Coraya
 * Corsican
 * Cozumel
 
 ## D
-* Daito
+* **Daito**
 
 ## E
-* Eurasian
+* **Eurasian**
 
 ## F
-* Faeroes
-* Fair Isle
+* **Faeroe**
 * Fasciated
-* Fawn-breasted
 * Flutist
 * Fulvous
 
 ## G
-* Giant
-* Grey
-* Grey-barred
-* Grey-breasted wood
-* Grey-mantled
-* Guadeloupe
+* **Guadeloupe**
 
 ## H
-* Happy
-* Hebridian
-* House
+* **Hebridian**
 
 ## I
-* Icelandic
-* Inca
+* **Inca**
 
 ## K
-* Kiska
+* **Kiska**
 * Kodiak
 
 ## L
-* Libyan
-* Long-billed
+* **Libyan**
 
 ## M
 * Magrath
 * Marsh
 * Martinique
-* Mediterranean
 * Mérida
 * Mountain
-* Moustached
-* Munchique wood
+* **Moustached**
+* Munchique (wood)
 * Musician
 
 ## N
 * Nannus
-* Nava
-* Nepal
+* **Nava**
 * Niceforo
-* Nightingale
-* Northern
 
 ## O
-* Ochraceous
+* **Ochraceous**
 
 ## P
 * Pacific
-* Peruvian
-* Plain-tailed
+* **Peruvian**
 
 ## R
 * Riverside
 * Rock
-* Rufous
-* Rufous-and-white
-* Rufous-breasted
-* Rufous-browed
+* **Rufous** (and-white, breasted, browed)
 
 ## S
-* Santa Marta
 * Sedge
 * Seguam
 * Semidi
-* Sepia-brown
 * Shetland
 * Sinaloa
 * Socorro
 * Song
-* Sooty-headed
-* Speckle-breasted
-* Spotted
-* Spot-breasted
+* **Sooty** (headed)
 * St Kilda
 * Stevenson
-* Stripe-backed
-* Stripe-breasted
-* Stripe-throated
 * Sumichrast
-* Superciliated
 
 ## T
 * Tanaga
-* Tepui
-* Thrush-like
+* **Tepui**
 * Timberline
-* Tooth-billed
 
 ## U
-* Unalaska
+* **Unalaska**
 
 ## W
-* Whiskered
-* White-breasted wood
-* White-bellied
-* White-headed
-* Wing Branded
-# Winter
+* **Whisker** (-ed)
+* Winter
+* Wood
 
 ## Y
 * Yucatan
 
 ## Z
 * Zapata
+
+# Rejected Names
+The following names were rejected because they were deemed not suitable. These include famous places, colours, long names, other bird names, and others.
+
+* Alaska
+* Banded (Band-backed)
+* Barred
+* Bay
+* Bicolored
+* Black (bellied), throated)
+* Brown (throated)
+* British Isles
+* Caucasian
+* Carolina
+* Chestnut (breasted)
+* Fair Isle
+* Fawn (breasted)
+* Giant
+* Grey (barred, breasted wood, mantled)
+* Happy
+* House
+* Icelandic
+* Long-billed
+* Mediterranean
+* Nightingale
+* Nepal
+* Northern
+* Plain (tailed)
+* Sepia (brown)
+* Speckle (breasted)
+* Spotted (Spot-breasted)
+* Stripe (backed, breasted, throated)
+* Superciliated
+* Thrush (like)
+* Tooth (billed)
+* White (breasted wood, bellied, headed)
+* Wing (Branded)
