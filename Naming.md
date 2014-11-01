@@ -1,6 +1,6 @@
 Wren is named after small bird of the same name. I went for Wren because they are small, quick, and I really like them. When I was little we had a family of them come nest in our garden and they sand the most brilliant songs. It also opens up a lot of naming opportunities.
 
-## Aleutian (v0.1)
+## [Aleutian](https://github.com/Foggalong/Wren/releases/tag/v0.1-alpha) (v0.1)
 This was the first release of Wren as an independent platform, just two non specific scripts. Other potential names for this release were *Antioquia* and *Apolinar*.
 
 ## B
