@@ -8,10 +8,10 @@ When I started my own website I wanted to make as many of the technologies that 
 
 What instructions you need depend on what set-up you wish to use Wren with:
 
-* Alongside an existing website
 * As a stand-alone website
 * Using GitHub pages and git
-* Using GitHub pages (web-only)
+
+Each method has its own documentation and step-by-step walk throughs, and because Wren follows the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle each is super easy to use.
 
 ### More information
 
